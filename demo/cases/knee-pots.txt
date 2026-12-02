@@ -1,0 +1,9 @@
+# Made-up case. Not a real person.
+Synthetic: yes
+Case: demo-knee-pots
+Codes: Z96.651, G90.A
+Age: 58
+Weeks: 12
+Function: Walks 200 metres with a stick. Manages stairs with a rail. Stands for about 10 minutes before feeling dizzy.
+Goal: Walk to the shops and back.
+Goal: Climb one flight of stairs without stopping.

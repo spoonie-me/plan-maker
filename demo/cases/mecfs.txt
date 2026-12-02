@@ -1,0 +1,8 @@
+# Made-up case. Not a real person.
+Synthetic: yes
+Case: demo-mecfs
+Codes: G93.32
+Age: 41
+Weeks: 8
+Function: Housebound most days. A shower is followed by a rest of two hours.
+Goal: Sit up for a family meal once a week.

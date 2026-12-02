@@ -1,0 +1,8 @@
+# Made-up case. Not a real person.
+Synthetic: yes
+Case: demo-shoulder
+Codes: M75.10, X99.9
+Age: 52
+Weeks: 10
+Function: Cannot reach a high shelf. Sleeps badly on the right side.
+Goal: Lift a kettle with the right arm.
